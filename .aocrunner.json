@@ -33,16 +33,16 @@
     },
     {
       "part1": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "288",
         "attempts": [],
-        "time": null
+        "time": 1.448542
       },
       "part2": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "1164",
         "attempts": [],
-        "time": null
+        "time": 79.946209
       }
     },
     {
@@ -61,30 +61,32 @@
     },
     {
       "part1": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "25445",
         "attempts": [],
-        "time": null
+        "time": 0.927792
       },
       "part2": {
         "solved": false,
-        "result": null,
+        "result": "35264328",
         "attempts": [],
-        "time": null
+        "time": 176807.261208
       }
     },
     {
       "part1": {
-        "solved": false,
-        "result": null,
-        "attempts": [],
-        "time": null
+        "solved": true,
+        "result": "972",
+        "attempts": [
+          "649"
+        ],
+        "time": 362.6105
       },
       "part2": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "36,53",
         "attempts": [],
-        "time": null
+        "time": 353.871542
       }
     },
     {
